@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vasa Hår & Stil — Vasagatan, Göteborg</title>
+    <style>
+        /* Editorial & Asymmetric Premium Design */
+        :root {
+            --dark: #191919;
+            --sand: #e8e2da;
+            --sand-dark: #b5a490;
+            --bg: #fcfbfa;
+            --text: #2c2c2c;
+            --text-muted: #7a7a7a;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 300;
+            color: var(--dark);
+        }
+
+        /* Minimalist Header */
+        header {
+            padding: 30px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: transparent;
+            position: absolute;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 100;
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-name {
+            font-size: 20px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+
+        .brand-sub {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--sand-dark);
+            margin-top: 2px;
+        }
+
+        .nav-cta {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--dark);
+            text-decoration: none;
+            border-bottom: 1px solid var(--dark);
+            padding-bottom: 4px;
+            transition: color 0.3s, border-color 0.3s;
+        }
+
+        .nav-cta:hover {
+            color: var(--sand-dark);
+            border-color: var(--sand-dark);
+        }
+
+        /* Editorial Hero Section */
+        .hero-section {
+            min-height: 95vh;
+            display: flex;
+            align-items: center;
+            padding: 0 6%;
+            position: relative;
+            background: linear-gradient(90deg, rgba(252,251,250,0.9) 40%, rgba(252,251,250,0.2) 100%), 
+                        url('https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1600') no-repeat center right/cover;
+        }
+
+        .hero-content {
+            max-width: 650px;
+            margin-top: 80px;
+        }
+
+        .hero-section h1 {
+            font-size: 58px;
+            line-height: 1.15;
+            margin-bottom: 30px;
+            letter-spacing: -1px;
+        }
+
+        .hero-section p {
+            font-size: 16px;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            max-width: 500px;
+        }
+
+        .main-btn {
+            background-color: var(--dark);
+            color: var(--white);
+            padding: 18px 40px;
+            text-decoration: none;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+
+        .main-btn:hover {
+            background-color: var(--sand-dark);
+        }
+
+        /* Layout: Split Section (Asymmetrisk) */
+        .split-section {
+            padding: 120px 6%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 80px;
+        }
+
+        .split-col-left {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .split-col-right {
+            flex: 1.2;
+            min-width: 350px;
+            background-color: var(--sand);
+            padding: 60px;
+            position: relative;
+        }
+
+        .tagline {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--sand-dark);
+            margin-bottom: 20px;
+            display: block;
+            font-weight: 600;
+        }
+
+        .split-section h2 {
+            font-size: 38px;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+
+        .split-section p {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* Clean Minimalist Price List */
+        .menu-wrapper {
+            padding: 100px 6%;
+            background-color: var(--white);
+        }
+
+        .menu-header {
+            margin-bottom: 60px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 60px;
+        }
+
+        .menu-cat-title {
+            font-size: 22px;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+
+        .row-item {
+            margin-bottom: 25px;
+        }
+
+        .row-main {
+            display: flex;
+            justify-content: space-between;
+            font-size: 15px;
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+
+        .row-sub {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        /* Editorial Timeline Reviews */
+        .editorial-reviews {
+            padding: 120px 6%;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .review-line {
+            position: relative;
+            padding-left: 40px;
+            border-left: 1px solid var(--sand-dark);
+            margin-bottom: 60px;
+        }
+
+        .review-line::before {
+            content: "";
+            position: absolute;
+            left: -4px;
+            top: 5px;
+            width: 7px;
+            height: 7px;
+            background-color: var(--dark);
+            border-radius: 50%;
+        }
+
+        .review-line p {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 20px;
+            font-style: italic;
+            line-height: 1.5;
+            color: var(--dark);
+            margin-bottom: 15px;
+        }
+
+        .review-line .author {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--sand-dark);
+            font-weight: 600;
+        }
+
+        /* Dynamic Banner Close */
+        .closing-banner {
+            background-color: var(--dark);
+            color: var(--white);
+            padding: 100px 6%;
+            text-align: center;
+        }
+
+        .closing-banner h3 {
+            color: var(--white);
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .closing-banner p {
+            color: #a3a3a3;
+            max-width: 500px;
+            margin: 0 auto 40px auto;
+            font-size: 15px;
+        }
+
+        .white-btn {
+            background-color: var(--white);
+            color: var(--dark);
+            padding: 18px 40px;
+            text-decoration: none;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            transition: opacity 0.2s;
+        }
+
+        .white-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: #777;
+            padding: 80px 6% 40px 6%;
+            font-size: 13px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        footer h4 {
+            color: var(--white);
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+        }
+
+        footer p {
+            margin-bottom: 12px;
+        }
+
+        footer a {
+            color: #aaa;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: var(--sand-dark);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero-section h1 { font-size: 40px; }
+            .split-section { padding: 60px 20px; gap: 40px; }
+            .split-col-right { padding: 30px; }
+            .menu-wrapper, .editorial-reviews { padding: 60px 20px; }
+        }
+    </style>
+    <!-- Laddar lyxigt typsnitt för rubriker -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- MINIMALISTISK HEADER -->
+    <header>
+        <div class="brand">
+            <span class="brand-name">Vasa Hår & Stil</span>
+            <span class="brand-sub">Vasagatan • Gbg</span>
+        </div>
+        <a href="tel:0739431217" class="nav-cta">Ring salongen</a>
+    </header>
+
+    <!-- EDITORIAL HERO -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Hårvård definierad av form, stil och personlighet.</h1>
+            <p>I en av Göteborgs mest anrika stadsdelar hittar du vår avslappnade oas. Vi kombinerar modern precision med genuint hantverk för att lyfta fram din unika stil.</p>
+            <a href="tel:0739431217" class="main-btn">Boka konsultation</a>
+        </div>
+    </section>
+
+    <!-- ASYMMETRISK PRESENTATION -->
+    <section class="split-section">
+        <div class="split-col-left">
+            <span class="tagline">Filosofi</span>
+            <h2>Vi tror inte på standardiserade lösningar.</h2>
+            <p>Varje klippning och färgbehandling hos oss på Vasa Hår & Stil inleds med ett samtal. Genom att förstå dina dagliga rutiner, din hårtyp och dina önskemål skapar vi en frisyr som inte bara ser fantastisk ut när du lämnar oss – utan som är enkel att styla själv, varje dag.</p>
+            <p>Vår salong på Vasagatan 15 är byggd för att vara en plats där du kan stänga ute stadens brus, luta dig tillbaka och lita helt på hantverket.</p>
+        </div>
+        <div class="split-col-right">
+            <span class="tagline">Egenskaper</span>
+            <h3 style="font-size: 24px; margin-bottom: 20px;">Det som utmärker oss</h3>
+            <p style="color: var(--dark); font-weight: 500;">• Skräddarsydd service i centrum</p>
+            <p>Vi håller oss ständigt uppdaterade med de senaste teknikerna inom färg och form, men vår viktigaste egenskap är lyhördhet.</p>
+            <p style="color: var(--dark); font-weight: 500; margin-top: 20px;">• Centralt men harmoniskt</p>
+            <p>Beläget mitt på Vasagatan med utmärkta förbindelser, men med en lugn atmosfär på insidan.</p>
+        </div>
+    </section>
+
+    <!-- CLEAN PRISLISTA -->
+    <section class="menu-wrapper">
+        <div class="menu-header">
+            <span class="tagline">Prislista</span>
+            <h2 style="font-size: 32px;">Våra Behandlingar</h2>
+        </div>
+        
+        <div class="menu-grid">
+            <div>
+                <h3 class="menu-cat-title">Klipp & Form</h3>
+                <div class="row-item">
+                    <div class="row-main"><span>Damklippning</span><span>fr. 590 kr</span></div>
+                    <div class="row-sub">Inkluderar tvätt, hårbottenmassage samt noggrann formklippning och styling.</div>
+                </div>
+                <div class="row-item">
+                    <div class="row-main"><span>Herrklippning</span><span>fr. 490 kr</span></div>
+                    <div class="row-sub">Klassisk eller modern klippning anpassad efter din stil och hårstruktur.</div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="menu-cat-title">Färg & Kreativitet</h3>
+                <div class="row-item">
+                    <div class="row-main"><span>Klippning & Färg</span><span>fr. 1 450 kr</span></div>
+                    <div class="row-sub">En helhetsförvandling där vi anpassar nyans och klippning efter dina unika drag.</div>
+                </div>
+                <div class="row-item">
+                    <div class="row-main"><span>Slingor</span><span>fr. 1 200 kr</span></div>
+                    <div class="row-sub">Ljusa eller mörka skiftningar skapade med precision för ett naturligt resultat.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE RECENSIONER -->
+    <section class="editorial-reviews">
+        <span class="tagline" style="text-align: center; margin-bottom: 40px;">Omdömen</span>
+        
+        <div class="review-line">
+            <p>"Helt otrolig frisörupplevelse! Jag kom in utan att ha bokat tid och Fiffi var supersnäll och tog emot mig. Otroligt effektiv, noggrann och trevlig. Fick fantastisk service och bättre resultat än jag hoppades på!"</p>
+            <div class="author">Emmy Adamson — Google Maps</div>
+        </div>
+
+        <div class="review-line">
+            <p>"Fiffi är en så duktig och behaglig frisör. Hon kan sitt hantverk! Jag är jättenöjd återigen. Mysig och fin salong."</p>
+            <div class="author">Runa Lundgren — Google Maps</div>
+        </div>
+
+        <div class="review-line">
+            <p>"Har klippt mig hos olika frisörer på Vasa Hår & Stil och kan inget annat än att ge salongen 5/5 stjärnor. Alla frisörer är professionella, duktiga och serviceinriktade."</p>
+            <div class="author">Elias Jokhadar — Google Maps</div>
+        </div>
+    </section>
+
+    <!-- CLOSING BANNER -->
+    <section class="closing-banner">
+        <h3>Hitta din nya tid hos oss</h3>
+        <p>Vi erbjuder både bokade tider och drop-in i mån av tid. Ring salongen direkt så matchar vi dig med rätt frisör för dina önskemål.</p>
+        <a href="tel:0739431217" class="white-btn">Ring 073-943 12 17</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h4>Vasa Hår & Stil</h4>
+                <p>En personlig salong på Vasagatan i Göteborg med fokus på kvalificerad hårvård och ett behagligt bemötande.</p>
+            </div>
+            <div>
+                <h4>Kontakt</h4>
+                <p>📍 Vasagatan 15, 411 24 Göteborg</p>
+                <p>📞 <a href="tel:0739431217">073-943 12 17</a></p>
+            </div>
+            <div>
+                <h4>Tider</h4>
+                <p>Måndag - Fredag: 09:00 - 18:00</p>
+                <p>Lördag: 09:00 - 14:00</p>
+                <p>Söndag: Stängt</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Vasa Hår & Stil. Skapad med fokus på skandinavisk minimalism.
+        </div>
+    </footer>
+
+</body>
+</html>
